@@ -1,0 +1,4 @@
+edu/supmti/hadoop/Main.class
+ReadHDFS.class
+HadoopFileStatus.class
+WriteHDFS.class
